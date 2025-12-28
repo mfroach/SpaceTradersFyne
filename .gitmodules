@@ -1,0 +1,3 @@
+[submodule "SpaceTraders"]
+	path = SpaceTraders
+	url = https://codeberg.org/mfroach/SpaceTraders.git
